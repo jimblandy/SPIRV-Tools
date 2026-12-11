@@ -3,7 +3,7 @@ use_relative_paths = True
 vars = {
   'github': 'https://github.com',
 
-  'abseil_revision': '8b2b78bb9bc570ea422fc891392d2ebdb35468b1',
+  'abseil_revision': '3e8ae7e8ca2ba25a4755a4303ac5534b44ed9531',
 
   'effcee_revision': '874b47102c57a8979c0f154cf8e0eab53c0a0502',
 
