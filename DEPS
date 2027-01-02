@@ -12,7 +12,7 @@ vars = {
   # Use protobufs before they gained the dependency on abseil
   'protobuf_revision': 'v21.12',
 
-  're2_revision': 'c84a140c93352cdabbfb547c531be34515b12228',
+  're2_revision': 'f8d59480c652c6ced3de7de5a54f43769c6feb1a',
 
   'spirv_headers_revision': 'aa6cef192b8e693916eb713e7a9ccadf06062ceb',
 }
